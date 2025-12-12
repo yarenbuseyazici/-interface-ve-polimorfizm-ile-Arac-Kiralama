@@ -1,0 +1,14 @@
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\bin\Debug\net10.0\Araç Kirlama Sistemi.exe
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\bin\Debug\net10.0\Araç Kirlama Sistemi.deps.json
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\bin\Debug\net10.0\Araç Kirlama Sistemi.runtimeconfig.json
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\bin\Debug\net10.0\Araç Kirlama Sistemi.dll
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\bin\Debug\net10.0\Araç Kirlama Sistemi.pdb
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.AssemblyInfoInputs.cache
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.AssemblyInfo.cs
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.csproj.CoreCompileInputs.cache
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.dll
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\refint\Araç Kirlama Sistemi.dll
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.pdb
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\Araç Kirlama Sistemi.genruntimeconfig.cache
+C:\C# kodları\Araç Kirlama Sistemi\Araç Kirlama Sistemi\obj\Debug\net10.0\ref\Araç Kirlama Sistemi.dll
